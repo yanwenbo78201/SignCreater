@@ -40,9 +40,9 @@
 /* Begin PBXFileReference section */
 		038D40D775B4EC27FB7C3906F9337C5B /* Pods-SignCreater_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SignCreater_Example.modulemap"; sourceTree = "<group>"; };
 		0D211CDAD8AAC5E34610960CAC6DEA68 /* Pods-SignCreater_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SignCreater_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		12851282A15C47B2EE906A2330C23F39 /* Pods-SignCreater_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SignCreater_Example"; path = Pods_SignCreater_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		16652624A12969C25565EFBD8766E5B1 /* SignCreater */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SignCreater; path = SignCreater.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		1A748531D38ECD54E93BA62408D8E10D /* Pods-SignCreater_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SignCreater_Tests"; path = Pods_SignCreater_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		12851282A15C47B2EE906A2330C23F39 /* Pods_SignCreater_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SignCreater_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		16652624A12969C25565EFBD8766E5B1 /* SignCreater.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SignCreater.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A748531D38ECD54E93BA62408D8E10D /* Pods_SignCreater_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SignCreater_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D5A4523AB95D5055B0C1A80AC28F0B3 /* Pods-SignCreater_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SignCreater_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
 		28FDBDAAC3988810065EA7918777E2D3 /* Pods-SignCreater_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SignCreater_Tests-umbrella.h"; sourceTree = "<group>"; };
 		34AD3C127350FDE3B1B50C9A027C55D5 /* Pods-SignCreater_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SignCreater_Example-umbrella.h"; sourceTree = "<group>"; };
@@ -55,19 +55,19 @@
 		57794C92ECBA42215783D9614D560000 /* Pods-SignCreater_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SignCreater_Tests-Info.plist"; sourceTree = "<group>"; };
 		581D30A6D6D64CA26784B47F69B00BE6 /* Pods-SignCreater_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SignCreater_Example-frameworks.sh"; sourceTree = "<group>"; };
 		588854BBEB6B14855FB30D4A9138DC19 /* SignCreater.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SignCreater.release.xcconfig; sourceTree = "<group>"; };
-		5D4BB31EBE8B3886DFE3AECF84F26ED6 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		5D4BB31EBE8B3886DFE3AECF84F26ED6 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		6D9218AACACE7C59297B0FD3937DA3B0 /* SignCreater.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SignCreater.h; path = SignCreater/Classes/SignCreater.h; sourceTree = "<group>"; };
 		75F2168225D5124549BB140811DC62F4 /* SignCreater.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SignCreater.m; path = SignCreater/Classes/SignCreater.m; sourceTree = "<group>"; };
 		879D37876478E4B551F439744D2FC43C /* Pods-SignCreater_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SignCreater_Example-dummy.m"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		B153DB550385A23BDE742DB76FC1D4EC /* Pods-SignCreater_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SignCreater_Tests-dummy.m"; sourceTree = "<group>"; };
 		B48C3E503224C1778E76D54289DD3854 /* SignCreater.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SignCreater.debug.xcconfig; sourceTree = "<group>"; };
 		C7CD2B9F15DA69F9CF74909C3430D780 /* Pods-SignCreater_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SignCreater_Tests.modulemap"; sourceTree = "<group>"; };
 		C9130CD97F0C6E187A9C2231DEA5F185 /* Pods-SignCreater_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SignCreater_Example.release.xcconfig"; sourceTree = "<group>"; };
 		DED6F83D31BEDDFBB0E856D30924C84B /* SignCreater-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SignCreater-prefix.pch"; sourceTree = "<group>"; };
 		E2F497A9F2969B6AD7A142E234A1F0A7 /* Pods-SignCreater_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SignCreater_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		E8A5B4B2071B219CA808D6299F19EE53 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
-		EB5AF5AF88E5D4525C182BD4531ABC3C /* SignCreater.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SignCreater.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		E8A5B4B2071B219CA808D6299F19EE53 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		EB5AF5AF88E5D4525C182BD4531ABC3C /* SignCreater.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = SignCreater.podspec; sourceTree = "<group>"; tabWidth = 2; };
 		F5D0F67B84FF4BA3DE02BA9BE46437AD /* SignCreater-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SignCreater-dummy.m"; sourceTree = "<group>"; };
 		FB751D762925991A1D203D3555E55602 /* Pods-SignCreater_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SignCreater_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		FBBA5033BF371C686AA1CCEFE423544F /* Pods-SignCreater_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SignCreater_Tests.debug.xcconfig"; sourceTree = "<group>"; };
@@ -137,9 +137,9 @@
 		8B7E689F4FD02CBB0B288FCF8C81A413 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				12851282A15C47B2EE906A2330C23F39 /* Pods-SignCreater_Example */,
-				1A748531D38ECD54E93BA62408D8E10D /* Pods-SignCreater_Tests */,
-				16652624A12969C25565EFBD8766E5B1 /* SignCreater */,
+				12851282A15C47B2EE906A2330C23F39 /* Pods_SignCreater_Example.framework */,
+				1A748531D38ECD54E93BA62408D8E10D /* Pods_SignCreater_Tests.framework */,
+				16652624A12969C25565EFBD8766E5B1 /* SignCreater.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -272,7 +272,7 @@
 			);
 			name = SignCreater;
 			productName = SignCreater;
-			productReference = 16652624A12969C25565EFBD8766E5B1 /* SignCreater */;
+			productReference = 16652624A12969C25565EFBD8766E5B1 /* SignCreater.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		385B070706A55157141B24F908C0C451 /* Pods-SignCreater_Example */ = {
@@ -291,7 +291,7 @@
 			);
 			name = "Pods-SignCreater_Example";
 			productName = Pods_SignCreater_Example;
-			productReference = 12851282A15C47B2EE906A2330C23F39 /* Pods-SignCreater_Example */;
+			productReference = 12851282A15C47B2EE906A2330C23F39 /* Pods_SignCreater_Example.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		43575D973EA940B4CE9092D386C07E4A /* Pods-SignCreater_Tests */ = {
@@ -310,7 +310,7 @@
 			);
 			name = "Pods-SignCreater_Tests";
 			productName = Pods_SignCreater_Tests;
-			productReference = 1A748531D38ECD54E93BA62408D8E10D /* Pods-SignCreater_Tests */;
+			productReference = 1A748531D38ECD54E93BA62408D8E10D /* Pods_SignCreater_Tests.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -331,8 +331,6 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 8B7E689F4FD02CBB0B288FCF8C81A413 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -573,8 +571,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};

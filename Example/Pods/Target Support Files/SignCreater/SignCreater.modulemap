@@ -1,0 +1,6 @@
+framework module SignCreater {
+  umbrella header "SignCreater-umbrella.h"
+
+  export *
+  module * { export * }
+}

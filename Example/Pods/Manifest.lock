@@ -1,0 +1,16 @@
+PODS:
+  - SignCreater (0.1.0)
+
+DEPENDENCIES:
+  - SignCreater (from `../`)
+
+EXTERNAL SOURCES:
+  SignCreater:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SignCreater: d49cf1a7809aacf3feb36ece0891db3e1723088c
+
+PODFILE CHECKSUM: 925412b410d8efa469db3882197a8018fbe71362
+
+COCOAPODS: 1.16.2

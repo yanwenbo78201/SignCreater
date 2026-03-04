@@ -10,6 +10,7 @@
 #endif
 #endif
 
+#import "SignCreater.h"
 
 FOUNDATION_EXPORT double SignCreaterVersionNumber;
 FOUNDATION_EXPORT const unsigned char SignCreaterVersionString[];
